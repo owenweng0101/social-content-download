@@ -1,0 +1,23 @@
+# Downloaded content and runtime data
+downloads/
+output/
+artifacts/
+*.part
+*.headers
+*.log
+*.zip
+*.mp4
+*.mov
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+.env
+.env.*
+*.pem
+*.key
+*.p12
+node_modules/
+.DS_Store
